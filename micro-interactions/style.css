@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(0, 0, 0);
+    color:rgb(252, 0, 0);
+
+}
+a{
+    color:blue;
+    text-decoration: none;
+    font-size:36px;
+    border: radius 10px;
+    margin-bottom: 20px;
+    display: block;
+    background-color: white;
+    width: 25%;
+    margin-left:35%;
+}
+.wrapper{
+    padding:25px;
+    margin:30px;
+    text-align: center;
+}
+#heroimg{
+    margin-left:33%;
+    margin-right:33%;
+    width:33%;
+}
+#google:hover {
+    background-color: #ffff00;
+    color:chocolate;
+}
+
+#spotify:active {
+    width: 33%;
+    margin-left: 33%;
+    font-size: 40px;
+    background-color: #ffff00;
+    color:red
+}
+
+#instagram:visited {
+    background-color:aqua;
+    color:blue;
+}
